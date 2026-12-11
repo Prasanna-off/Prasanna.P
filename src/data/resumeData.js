@@ -131,5 +131,8 @@ export const CERTIFICATES = [
   { image: '/Certificates/c12.jpg', alt: 'Prasanna P — Certificate 12' },
   { image: '/Certificates/c13.jpg', alt: 'Prasanna P — Certificate 13' },
   { image: '/Certificates/c14.jpg', alt: 'Prasanna P — Certificate 14' },
-  { image: '/Certificates/c15.png', alt: 'Prasanna P — Certificate 15' }
+  { image: '/Certificates/c15.png', alt: 'Prasanna P — Certificate 15' },
+  { image: '/Certificates/c16.jpg', alt: 'Prasanna P — Certificate 16' },
+  { image: '/Certificates/c17.jpg', alt: 'Prasanna P — Certificate 17' },
+  { image: '/Certificates/c18.jpg', alt: 'Prasanna P — Certificate 18' }
 ];

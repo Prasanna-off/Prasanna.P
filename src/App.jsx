@@ -737,6 +737,35 @@ export default function App() {
                   Certifications
                 </div>
               </div>
+
+              <div className="project-actions" style={{ marginTop: 22 }}>
+                <a
+                  href="https://drive.google.com/drive/folders/1nuNEOjSiqG97q_1Ia9F8crYfYA7H3byr?usp=sharing"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="project-link-anchor cursor-target"
+                  data-cursor-label="Open Drive"
+                >
+                  <SpecularButton
+                    size="md"
+                    radius={14}
+                    tint="#d4af37"
+                    tintOpacity={0.14}
+                    blur={10}
+                    textColor="#ffffff"
+                    lineColor="#f3d27a"
+                    baseColor="#6b4f12"
+                    intensity={1.1}
+                    idleIntensity={0.4}
+                  >
+                    <span>View All Certificates</span>
+                    <ExternalLink size={16} />
+                  </SpecularButton>
+                </a>
+                <span className="project-url-text">
+                  Hard to view in the carousel? Open all certificates on Google Drive
+                </span>
+              </div>
             </AnimatedContent>
           </div>
         </section>
